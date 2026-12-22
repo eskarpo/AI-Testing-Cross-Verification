@@ -1,0 +1,16 @@
+[
+  {"id":"C01","claim":"The transfer posted.","observations":[
+    {"source":"screen","root":"receipt","supports":true},
+    {"source":"api","root":"receipt","supports":true},
+    {"source":"journal","root":"accounting","supports":null}]},
+  {"id":"C02","claim":"The transfer posted.","observations":[
+    {"source":"screen","root":"receipt","supports":true},
+    {"source":"api","root":"receipt","supports":true},
+    {"source":"journal","root":"accounting","supports":false}]},
+  {"id":"C03","claim":"The transfer posted.","observations":[
+    {"source":"api","root":"receipt","supports":true},
+    {"source":"journal","root":"accounting","supports":true}]},
+  {"id":"C04","claim":"The transfer posted.","observations":[
+    {"source":"api","root":"receipt","supports":false},
+    {"source":"journal","root":"accounting","supports":false}]}
+]

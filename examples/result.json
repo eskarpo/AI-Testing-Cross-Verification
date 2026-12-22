@@ -1,0 +1,44 @@
+[
+  {
+    "id": "C01",
+    "status": "INSUFFICIENT",
+    "for": [
+      "receipt"
+    ],
+    "against": [],
+    "missing": [
+      "journal"
+    ]
+  },
+  {
+    "id": "C02",
+    "status": "CONFLICT",
+    "for": [
+      "receipt"
+    ],
+    "against": [
+      "accounting"
+    ],
+    "missing": []
+  },
+  {
+    "id": "C03",
+    "status": "SUPPORTED",
+    "for": [
+      "accounting",
+      "receipt"
+    ],
+    "against": [],
+    "missing": []
+  },
+  {
+    "id": "C04",
+    "status": "REFUTED",
+    "for": [],
+    "against": [
+      "accounting",
+      "receipt"
+    ],
+    "missing": []
+  }
+]
